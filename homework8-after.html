@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="keywords" content="accessibility, universal design, alternate format, web design, disability, higher education, ADA, Section 508, accommodations, assistive technology, DOJ, Department of Justice, WAI" />
+  <title>AHG Presenter Proposal Form 2020</title>
+
+  <link rel="stylesheet" href="css/ahgformstyle2020after.css" type="text/css" media="screen" />
+  <link rel="stylesheet" id="Lora-css" href="//fonts.googleapis.com/css?family=Lora%3A400%2C700&#038;ver=4.4.2" type="text/css" media="all" />
+</head>
+
+<body>
+<main role="main" id="content">
+  <header id="formheader">
+    <h1 id="formstart">AHG Presenter Proposal Form 2020</h1>
+    <h2 class="outline3">Accessing Higher Ground: Accessible Web, Media and Technology Conference <br>November 16 - 20, 2020</h2>
+    <p><em>Fields marked with * are required.</em></p>
+  </header>
+
+  <section>
+    <h2>Speaker Information</h2>
+    <form action="AHG_saveprop2020.php" method="post" id="AHGproposalform2020" role="form">
+
+      <fieldset>
+        <legend><strong>1st Presenter *</strong></legend>
+        <ul>
+          <li>
+            <label for="fstspkr1">First Name:</label>
+            <input id="fstspkr1" name="fstspkr1" type="text" required aria-required="true" />
+          </li>
+          <li>
+            <label for="lstname1">Last Name:</label>
+            <input id="lstname1" name="lstname1" type="text" required aria-required="true" />
+          </li>
+          <li>
+            <label for="degree1">Highest Academic Degree:</label>
+            <input id="degree1" name="degree1" type="text" required aria-required="true" />
+          </li>
+          <li>
+            <label for="company1">Institution or Organization:</label>
+            <input id="company1" name="company1" type="text" />
+          </li>
+          <li>
+            <label for="telno1">Phone Number:</label>
+            <input id="telno1" name="telno1" type="tel" required aria-required="true" />
+          </li>
+          <li>
+            <label for="email1">E-mail:</label>
+            <input id="email1" name="email1" type="email" required aria-required="true" />
+          </li>
+        </ul>
+      </fieldset>
+
+      <fieldset>
+        <legend>Have you presented at a national conference or taught a college-level, semester-long course? *</legend>
+        <div class="oneques">
+          <span>
+            <input value="1" id="natconfexp1_yes" name="natconfexp1" type="radio" required aria-required="true" />
+            <label for="natconfexp1_yes">Yes</label>
+          </span>
+          <span>
+            <input value="0" id="natconfexp1_no" name="natconfexp1" type="radio" />
+            <label for="natconfexp1_no">No</label>
+          </span>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Presenter 1 Bio (100–1000 characters)</legend>
+        <label for="Speaker1bio">Bio:</label>
+        <textarea id="Speaker1bio" name="Speaker1bio" cols="80" rows="4" minlength="100" maxlength="1000" required aria-required="true"></textarea>
+      </fieldset>
+
+      <section id="propinfo">
+        <h2>Proposal Information</h2>
+        <fieldset>
+          <legend>Title of Proposal *</legend>
+          <ul>
+            <li>
+              <label for="proptitle">Proposal Title:</label>
+              <input id="proptitle" name="proptitle" type="text" minlength="10" maxlength="150" required aria-required="true" />
+            </li>
+          </ul>
+        </fieldset>
+      </section>
+
+      <input type="submit" value="Submit your proposal" />
+    </form>
+  </section>
+</main>
+</body>
+</html>
